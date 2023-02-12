@@ -6,7 +6,7 @@ O fato de ele ter um servidor de aplicativo embutido (tomcat), facilita muito po
 
 **Menores custos nos ambientes**
 
-Por conta do spring boot já ter um servidor embutido, a empresa não irá precisar de arcar com custos de um grande servidor de aplicativo como o WebSphere da IBM e o WebLogic da Oracle
+Por conta do spring boot já ter um servidor embutido, a empresa não irá precisar de arcar com custos de licença de um grande servidor de aplicativo como o WebSphere da IBM e o WebLogic da Oracle
 
 **Benefícios do DevTools**
 
