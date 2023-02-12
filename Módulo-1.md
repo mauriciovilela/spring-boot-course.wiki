@@ -24,4 +24,4 @@ O bean é uma configuração que sobe junto com o Spring que irá possibilitar q
 
 **Chamando a api rest para gerar um log**
 
-`curl http://localhost:8080/log`
+`curl -i http://localhost:8080/log`
