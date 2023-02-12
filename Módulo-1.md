@@ -8,6 +8,10 @@ O fato de ele ter um servidor de aplicativo embutido (tomcat), facilita muito po
 
 Por conta do spring boot já ter um servidor embutido, a empresa não irá precisar de arcar com custos de um grande servidor de aplicativo como o WebSphere da IBM e o WebLogic da Oracle
 
+**Benefícios do DevTools**
+
+Quando é alterado qualquer arquivo java ou alteração no properties, o Spring boot é reinicializado automaticamente
+
 ## O que é e porque utilizar o @Bean
 
 O bean é uma configuração que sobe junto com o Spring que irá possibilitar qua a classe que esteja com esta anotação seja instanciada
