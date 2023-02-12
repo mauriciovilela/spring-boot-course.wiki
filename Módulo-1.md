@@ -20,4 +20,8 @@ O bean é uma configuração que sobe junto com o Spring que irá possibilitar q
 
 @Configuration, @Service, @Repository, @Controller
 
-Vamos pro exemplo prático...
+## Exemplos práticos
+
+**Chamando a api rest para gerar um log**
+
+`curl http://localhost:8080/log`
