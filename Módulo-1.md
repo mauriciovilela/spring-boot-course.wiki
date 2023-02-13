@@ -42,11 +42,6 @@ Na classe que tiver essa anotação, o objeto de log estará disponível set uti
 
 ## Gestão de dependências
 
-Temos duas formar de fazer a gestão de dependências no spring, utilizando o Gradle o Maven.
-No projeto nós optamos pelo Gradle.
+Temos duas formar de fazer a gestão de dependências no spring, utilizando o Gradle o Maven. No projeto nós optamos pelo Gradle.
 
-## Exemplos práticos
-
-**Chamando a api rest para gerar um log**
-
-`curl -i http://localhost:8080/log`
+O gradle faz toda gestão das bibliotecas que serão utilizas no seu projeto, juntamente com as suas versões.
