@@ -30,11 +30,11 @@ Com o @Data anotado nas classes, não precisa adicionar o get() and set() para c
 
 **Utilizar o design pattern Builder com o @Builder**
 
-Maneira de criar objetos sem precisarmos de construtores e faz o set()
+Maneira de criar objetos sem precisarmos de construtores e faz o get() set()
 
 **Anotação @RequiredArgsConstructor no contrutor**
 
-Maneira de criar objetos sem precisarmos de construtores e faz o set()
+Facilita na injeção de dependências, utilizando menos código
 
 **Facilitar a escrita de logs com @Slf4j**
 
