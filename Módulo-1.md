@@ -20,6 +20,31 @@ O bean é uma configuração que sobe junto com o Spring que irá possibilitar q
 
 @Configuration, @Service, @Repository, @Controller
 
+## Vantagens de utilizar o Lombok
+
+Muito utilizado para evitar repetição de código e aumentar a produtividade (boilerplate)
+
+**Gerando o get() e set() automaticamente**
+
+Com o @Data anotado nas classes, não precisa adicionar o get() and set() para cada propriedade
+
+**Utilizar o design pattern Builder com o @Builder**
+
+Maneira de criar objetos sem precisarmos de construtores e faz o set()
+
+**Anotação @RequiredArgsConstructor no contrutor**
+
+Maneira de criar objetos sem precisarmos de construtores e faz o set()
+
+**Facilitar a escrita de logs com @Slf4j**
+
+Na classe que tiver essa anotação, o objeto de log estará disponível set utilizado `log.info("hello world")`, não precisa de criar uma variável e instanciar o objeto.
+
+## Gestão de dependências
+
+Temos duas formar de fazer a gestão de dependências no spring, utilizando o Gradle o Maven.
+No projeto nós optamos pelo Gradle.
+
 ## Exemplos práticos
 
 **Chamando a api rest para gerar um log**
